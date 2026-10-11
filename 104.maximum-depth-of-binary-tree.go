@@ -14,7 +14,15 @@
  * }
  */
 func maxDepth(root *TreeNode) int {
-    
+
+	if root == nil {
+		return 0
+	}
+
+	// Time Comp O(n) 每個節點都要跑一次
+	// Space Comp O(n)
+	return 1 + max(maxDepth(root.Left), maxDepth(root.Right))
 }
+
 // @lc code=end
 
