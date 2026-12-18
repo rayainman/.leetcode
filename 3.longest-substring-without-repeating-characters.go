@@ -5,33 +5,33 @@
  */
 
 // @lc code=start
-func lengthOfLongestSubstring(s string) string {
+func lengthOfLongestSubstring(s string) int {
+	// 找到最長不重複子字串
 
 	rs := []rune(s)
-	lastSeenAt := make(map[rune]int)
+	// n := len(rs)
 
 	left, maxLen := 0, 0
-	bestStart := left
-	// Time Comp O(n)
-	// Space Comp O(m)
+
+	lastSeenIndex := make(map[rune]int)
+
 	for right, ch := range rs {
-		if pos, ok := lastSeenAt[ch]; ok && pos+1 > left {
+
+		if pos, ok := lastSeenIndex[ch]; ok && left < pos+1 {
 			left = pos + 1
 		}
 
-		lastSeenAt[ch] = right
+		lastSeenIndex[ch] = right
 
 		if right-left+1 > maxLen {
 			maxLen = right - left + 1
-			bestStart = left
 		}
 
 	}
 
-	return string(rs[bestStart : bestStart+maxLen])
-}
+	return maxLen
 
-// @lc code=end
+}
 
 // @lc code=end
 
