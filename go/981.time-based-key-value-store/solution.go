@@ -44,6 +44,8 @@ func (this *TimeMap) Get(key string, timestamp int) string {
 		return ""
 	}
 
+	// T: Set O(1) 攤銷;Get O(log n),n = 該 key 的筆數
+	// S: O(N),N = Set 總呼叫次數
 	i := lowerBound(this.m[key], timestamp+1) - 1
 
 	return this.m[key][i].val
@@ -71,4 +73,3 @@ func lowerBound(nums []entry, target int) int {
  * param_2 := obj.Get(key,timestamp);
  */
 // @lc code=end
-
