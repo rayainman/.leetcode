@@ -86,11 +86,5 @@
   "editor.lightbulb.enabled": "off",
   "github.copilot.enable": {
     "*": false
-  },
-  "leetcode.filePath": {
-    "golang": {
-      "folder": "go/${id}.${kebab-case-name}",
-      "filename": "solution.${ext}"
-    }
   }
 }
