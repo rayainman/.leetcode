@@ -82,7 +82,6 @@
   "editor.parameterHints.enabled": false,
   "editor.hover.enabled": "off",
   "editor.inlayHints.enabled": "off",
-  "editor.codeLens": false,
   "editor.lightbulb.enabled": "off",
   "github.copilot.enable": {
     "*": false
