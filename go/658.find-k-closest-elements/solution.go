@@ -12,31 +12,17 @@ func findClosestElements(arr []int, k int, x int) []int {
 	// T: O log (n) + O(k)
 	// S: O(1)
 
-	n := lowerBound(arr, x)
-
-	left := n - 1
-	right := n
-
-	for i := 0; i < k; i++ {
-
-		if left < 0 {
-			right++
-			continue
-		}
-		if right >= len(arr) {
-			left--
-			continue
-		}
-
-		if abs(arr[left]-x) <= abs(arr[right]-x) {
-			left--
+	left, right := -1, len(arr)-k
+	for left+1 < right {
+		mid := left + (right-left)/2
+		if x-arr[mid] <= arr[mid+k]-x {
+			right = mid
 		} else {
-			right++
+			left = mid
 		}
-
 	}
 
-	return arr[left+1 : right]
+	return arr[right : right+k]
 }
 
 func abs(num int) int {
