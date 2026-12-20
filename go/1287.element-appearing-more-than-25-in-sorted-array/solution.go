@@ -16,7 +16,8 @@ func findSpecialInteger(arr []int) int {
 		i := lowerBound(arr, c)
 		j := lowerBound(arr, c+1) - 1
 
-		if (j - i) >= n/4 {
+		count := j - i + 1
+		if count*4 > n {
 			return c
 		}
 	}
