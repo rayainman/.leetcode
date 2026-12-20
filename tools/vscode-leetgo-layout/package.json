@@ -1,0 +1,11 @@
+{
+  "name": "leetgo-layout",
+  "displayName": "leetgo layout",
+  "description": "Open question.md preview on the left and solution.go on the right for leetgo problems.",
+  "version": "0.0.1",
+  "publisher": "rayainman",
+  "license": "MIT",
+  "engines": { "vscode": "^1.80.0" },
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js"
+}
