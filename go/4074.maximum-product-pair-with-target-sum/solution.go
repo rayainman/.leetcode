@@ -31,9 +31,9 @@ func maxProductPair(nums []int, target int) []int {
 			} else {
 				ans = []int{p, i}
 			}
-		} else {
-			goal[n] = i
 		}
+		goal[n] = i
+
 	}
 
 	return ans
