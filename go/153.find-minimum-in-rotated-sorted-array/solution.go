@@ -15,7 +15,6 @@ func findMin(nums []int) int {
 	//  Space O(1)
 	for lo < hi {
 		mid := (lo + hi) / 2
-		times++
 		if nums[mid] > nums[hi] {
 			lo = mid + 1
 		} else {

@@ -1,5 +1,9 @@
 package main
 
+import (
+	"container/heap"
+)
+
 /*
  * @lc app=leetcode id=295 lang=golang
  *

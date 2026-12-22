@@ -1,5 +1,11 @@
 package main
 
+type TreeNode struct {
+	Val   int
+	Left  *TreeNode
+	Right *TreeNode
+}
+
 /*
  * @lc app=leetcode id=124 lang=golang
  *
@@ -17,6 +23,7 @@ package main
  */
 func maxPathSum(root *TreeNode) int {
     
+	panic("TODO")
 }
 // @lc code=end
 

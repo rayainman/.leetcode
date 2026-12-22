@@ -1,5 +1,15 @@
 package main
 
+import (
+	"math"
+)
+
+type TreeNode struct {
+	Val   int
+	Left  *TreeNode
+	Right *TreeNode
+}
+
 /*
  * @lc app=leetcode id=98 lang=golang
  *

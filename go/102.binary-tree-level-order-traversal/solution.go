@@ -1,5 +1,11 @@
 package main
 
+type TreeNode struct {
+	Val   int
+	Left  *TreeNode
+	Right *TreeNode
+}
+
 /*
  * @lc app=leetcode id=102 lang=golang
  *
@@ -17,6 +23,7 @@ package main
  */
 func levelOrder(root *TreeNode) [][]int {
     
+	panic("TODO")
 }
 
 // 先口述兩件事再寫:
@@ -24,7 +31,7 @@ func levelOrder(root *TreeNode) [][]int {
 // 2. 怎麼知道「一層到哪裡結束」?(不要加額外的標記節點。想想每輪開始時 queue 裡有什麼,和下一輪有什麼不同。)
 
 
-fun bfs(node *Tree)
+// fun bfs(node *Tree)
 
 // @lc code=end
 

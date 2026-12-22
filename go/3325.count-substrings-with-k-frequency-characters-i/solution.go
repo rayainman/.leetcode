@@ -9,6 +9,7 @@ package main
 // @lc code=start
 func numberOfSubstrings(s string, k int) int {
     
+	panic("TODO")
 }
 // @lc code=end
 

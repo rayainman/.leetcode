@@ -9,6 +9,7 @@ package main
 // @lc code=start
 func longestPalindrome(s string) int {
     
+	panic("TODO")
 }
 // @lc code=end
 

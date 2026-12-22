@@ -1,5 +1,9 @@
 package main
 
+import (
+	"sort"
+)
+
 /*
  * @lc app=leetcode id=1385 lang=golang
  *
@@ -9,7 +13,7 @@ package main
 // @lc code=start
 func findTheDistanceValue(arr1 []int, arr2 []int, d int) int {
 
-	ksort.Ints(arr2)
+	sort.Ints(arr2)
 
 	ans := 0
 

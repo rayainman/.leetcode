@@ -15,6 +15,7 @@ func beautifulSplits(nums []int) int {
 
 	//  [1,2,3,4,1]
 
+	panic("TODO")
 }
 
 // @lc code=end

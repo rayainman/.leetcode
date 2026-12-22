@@ -5,9 +5,6 @@ package main
  *
  * [875] Koko Eating Bananas
  */
-import (
-	"math"
-)
 
 // @lc code=start
 func minEatingSpeed(piles []int, h int) int {

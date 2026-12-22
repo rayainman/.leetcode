@@ -14,11 +14,13 @@ type OrderedStream struct {
 
 func Constructor(n int) OrderedStream {
     
+	panic("TODO")
 }
 
 
 func (this *OrderedStream) Insert(idKey int, value string) []string {
     
+	panic("TODO")
 }
 
 

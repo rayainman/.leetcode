@@ -1,5 +1,10 @@
 package main
 
+type Node struct {
+	Val       int
+	Neighbors []*Node
+}
+
 /*
  * @lc app=leetcode id=133 lang=golang
  *
